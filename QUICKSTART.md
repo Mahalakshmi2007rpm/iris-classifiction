@@ -31,6 +31,19 @@ jupyter notebook notebooks/iris_classification.ipynb
 # - Save best model to models/
 ```
 
+If `jupyter` is not recognized in PowerShell, use one of these instead:
+
+```powershell
+# Option 1: activate the virtual environment first
+.\.venv\Scripts\Activate.ps1
+jupyter notebook notebooks\iris_classification.ipynb
+
+# Option 2: run the launcher directly
+.\run_notebook.ps1
+```
+
+On Windows, you can also double-click `run_notebook.bat`.
+
 ## Making Predictions
 
 ### Method 1: Quick Command
