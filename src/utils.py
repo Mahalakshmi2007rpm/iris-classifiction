@@ -65,7 +65,7 @@ def print_model_evaluation(y_true, y_pred, model_name, labels=None):
     print("\nConfusion Matrix:")
     print(cm)
     
-    if labels:
+    if labels is not None:
         print("\nClassification Report:")
         print(classification_report(y_true, y_pred, target_names=labels))
     

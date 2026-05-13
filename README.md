@@ -62,6 +62,16 @@ jupyter notebook notebooks/iris_classification.ipynb
 # - Save best model to models/
 ```
 
+### 2a. Train Manually From Command Line
+
+If you want to train the model once without opening the notebook, run:
+
+```bash
+python -m src.train
+```
+
+This will train Logistic Regression, k-NN, and Decision Tree, then save the best model to `models/best_iris_model.joblib` and the encoder to `models/label_encoder.joblib`.
+
 ### 3. Make Predictions
 
 ```bash
